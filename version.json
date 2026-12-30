@@ -1,0 +1,11 @@
+{
+ "v": "1.8",
+ "minCode": 9,
+ "files": {
+  "index.html": "9b695aaf71771091bc65c5145c4e62824fa3da1a86cb0bae483c03a547dfeab6",
+  "parser.js": "c3e2ad137c1fc8f0aaf3a606615213285b8c4247650c013ee062c525a50e92b1",
+  "flavor.js": "1d68a7c8af688a312f2b2b6a317d22b601e8d35c8f97b4cc3fb3b89d4c5c9ff7"
+ },
+ "base": "https://raw.githubusercontent.com/atlaspeakstravel/driver-planner-updates/main/",
+ "sig": "2Hm9kFc3saSFUay79YPyhjtDa39S3wABKpJLSc/GxMIucCufBAPeifa0yoLKjlONZXGlVlDqbcsTN6g1iCGx6g=="
+}
