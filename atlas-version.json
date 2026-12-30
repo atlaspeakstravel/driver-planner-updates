@@ -1,1 +1,11 @@
-{"v":"6.8","minCode":59,"files":{"index.html":"bbfd01c6ca2b98c391e0eee49327640609a511bba97d820485abaddd688077bd","parser.js":"c3e2ad137c1fc8f0aaf3a606615213285b8c4247650c013ee062c525a50e92b1","flavor.js":"aedd992868bad396a54fe7656d6296f33d9a0b7f75a0c50a64fb43435b2a1a44"},"base":"https://raw.githubusercontent.com/atlaspeakstravel/driver-planner-updates/main/","sig":"A3Xd7Imp/c0fiqfI1aX09mh+VIauLqKlrJRXPf7NLde0y0neE5DUZ3ZCGTm8FaJcgQr3zOoZSzstC1+eZJd01w=="}
+{
+ "v": "6.9",
+ "minCode": 59,
+ "files": {
+  "index.html": "161f82b9f92e957742df44adbef20f9f32945441375b26ddde11209f1e6cf9d6",
+  "parser.js": "c3e2ad137c1fc8f0aaf3a606615213285b8c4247650c013ee062c525a50e92b1",
+  "flavor.js": "aedd992868bad396a54fe7656d6296f33d9a0b7f75a0c50a64fb43435b2a1a44"
+ },
+ "base": "https://raw.githubusercontent.com/atlaspeakstravel/driver-planner-updates/main/",
+ "sig": "zdfdHq3fhQjCmctYKgtdEcnxwgFXHRVgXyfU7F4N/y1SVDLeBwGwzFv/Tike0Qg69d1iJHY2ej8y5Ezjph0ZTQ=="
+}
